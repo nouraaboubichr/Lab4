@@ -102,6 +102,9 @@ git push
 
 La CI se relance sur la PR. Vérifier que les deux tests passent avant de fusionner.
 
-## 5. Bilan
+<img width="484" height="367" alt="image" src="https://github.com/user-attachments/assets/dca38733-77db-41fc-9115-a40246d2201d" />
+<img width="466" height="292" alt="image" src="https://github.com/user-attachments/assets/4f1d1a65-3634-4adb-9b4a-6726ed96abe0" />
+<img width="354" height="406" alt="image" src="https://github.com/user-attachments/assets/a264924e-c58c-44da-8fa8-706b505e55f5" />
 
-Le workflow automatise la vérification syntaxique et les tests à chaque push sur main ou Pull Request vers main. Les captures d'exécution locale permettent de vérifier les commandes, mais seul l'onglet Actions de votre dépôt permet de confirmer une exécution sur les runners GitHub.
+
+
